@@ -27,16 +27,16 @@ This is also used during the creation of an _integration_ when selecting the _co
 | `Action`
 | Each `Connector` has one or more `Action`s associated. For example: A "Twitter" `Connector` has several `Actions`: "TwitterMention", "TwitterSearch", ... The _action_ is selected during the creation of an _integration_ as part of the https://redhat.invisionapp.com/share/JG9JWFD5H#/screens/221870785[integration wizard]
 
-| _action connection field_
+| _action field_
 | `ActionProperty`
 | These are the possible field values which can be edited when configuring the connection as part of an integration as shown as  this https://redhat.invisionapp.com/share/HW9OF54BQ#/screens[step in the integration wizard].
 
-| _action connection value_
+| _action value_
 | `ActionInstanceProperty`
-| Analogous to the _connection value_s specified when creating a _connection_ which holds the values configured, the _action connection value_ holds the `Action` specific configuration values.
+| Analogous to the _connection value_s specified when creating a _connection_ which holds the values configured, the _action value_ holds the `Action` specific configuration values.
 
 | _start / end connection_ (looking for a better name)
 | `ActionInstance`
-| The fully configured _connection_ with the selected action and references to the _connection configuration values_ and the _action configuration values_. Its created as part of the integration wizard when the start / end connections has been added, like after this https://redhat.invisionapp.com/share/HW9OF54BQ#/screens[step]
+| The fully configured _connection_ with the selected action and references to the _connection values_ and the _action values_. Its created as part of the integration wizard when the start / end connections has been added, like after this https://redhat.invisionapp.com/share/HW9OF54BQ#/screens[step]
 
 |===
