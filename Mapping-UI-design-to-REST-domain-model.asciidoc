@@ -23,13 +23,13 @@ Following the https://redhat-ipaas.github.io/designs/)[UX walkthrough] the follo
 | The _connection type_ and the _connection values_ together are the _connection_. 
 This is also used during the creation of an _integration_ when selecting the _connection_ (like https://redhat.invisionapp.com/share/3994CEWT6#/screens[here] in the lower half). `ConfiguredConnector` is associated with a single `Connector` and refers to multiple `ConfigureConnectorProperty` objects.
 
-| ????
+| _action_
 | `Action`
-| Each `Connector` has one or more `Action`s associated. For example: A "Twitter" `Connector` has several `Actions`: "TwitterMention", "TwitterSearch", ... The `Action` should be selected during the creation of an _integration_ before action specific config values can be added. (Not sure whether the action selection is maybe part of this https://redhat.invisionapp.com/share/HW9OF54BQ#/screens[form], and the form changes dynamically when the action changes to include the selected action's _action connection field_ ?)
+| Each `Connector` has one or more `Action`s associated. For example: A "Twitter" `Connector` has several `Actions`: "TwitterMention", "TwitterSearch", ... The _action_ is selected during the creation of an _integration_ as part of the https://redhat.invisionapp.com/share/JG9JWFD5H#/screens/221870785[integration wizard]
 
 | _action connection field_
 | `ActionProperty`
-| These are the possible field values which can be edited when configuring the connection as part of an integration as shown as  this https://redhat.invisionapp.com/share/HW9OF54BQ#/screens[step in the integration wizard]. These fields are in addition to the editable `ConnectorProperties` of the selected `ConfiguredConnector` (predefined in the _connection_). These additional fields specific are specific for the selected `Action`.
+| These are the possible field values which can be edited when configuring the connection as part of an integration as shown as  this https://redhat.invisionapp.com/share/HW9OF54BQ#/screens[step in the integration wizard].
 
 | _action connection value_
 | `ActionInstanceProperty`
@@ -40,8 +40,3 @@ This is also used during the creation of an _integration_ when selecting the _co
 | The fully configured _connection_ with the selected action and references to the _connection configuration values_ and the _action configuration values_. Its created as part of the integration wizard when the start / end connections has been added, like after this https://redhat.invisionapp.com/share/HW9OF54BQ#/screens[step]
 
 |===
-
-
-### Question
-
-* In the UI where is the `Action` selected ? Is this part of the definition of an _Integration_ ?
