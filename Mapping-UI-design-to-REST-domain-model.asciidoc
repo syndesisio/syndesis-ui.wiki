@@ -1,6 +1,6 @@
 The https://github.com/redhat-ipaas/ipaas-rest[ipaas-rest] server use an own domain model which can be inferred from this https://github.com/rhuss/ipaas-rest/blob/69e4a8a65a4d0b297e803ae2e1f283739199cf5d/docs/database/schema.png[schema].
 
-Following the https://redhat-ipaas.github.io/designs/)[UX walkthrough] the following mappings can be inferred (all UX objects are in _italics_, all domain objects in `FixedWidth`.
+Following the https://redhat-ipaas.github.io/designs/[UX walkthrough] the following mappings can be inferred (all UX objects are in _italics_, all domain objects in `FixedWidth`.
 
 [cols="1,1,2"]
 |===
